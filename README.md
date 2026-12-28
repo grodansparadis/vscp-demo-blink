@@ -1,5 +1,7 @@
 # vscp-demo-blink
 
+**Documentation:** <https://docs.vscp.org/>
+
 VSCP blink demo is a minimalistic VSCP demo available on multiple platforms. It can be used as a starting point for your own code or as just an example to learn from.
 
 The MDF file for the device is [here](http://eurosource.se/blink01.xml)
